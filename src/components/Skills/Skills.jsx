@@ -2,28 +2,31 @@ import './Skills.css';
 
 const SKILLS = [
   { category: 'Frontend', icon: '🎨', items: [
-    { name: 'React', level: 75 },
+    { name: 'React', level: 80 },
+    { name: 'TypeScript', level: 70 },
     { name: 'JavaScript', level: 80 },
+    { name: 'React Native', level: 60 },
     { name: 'HTML / CSS', level: 90 },
-    { name: 'Bootstrap', level: 85 },
   ]},
-  { category: 'Backend', icon: '⚙️', items: [
-    { name: 'Node.js', level: 75 },
+  { category: 'Backend & API', icon: '⚙️', items: [
+    { name: 'Node.js / Express', level: 80 },
+    { name: 'API REST / JWT', level: 80 },
     { name: 'PHP / Symfony', level: 75 },
     { name: 'Spring Boot', level: 60 },
-    { name: 'API REST', level: 70 },
   ]},
   { category: 'Base de données', icon: '🗄️', items: [
+    { name: 'PostgreSQL', level: 80 },
     { name: 'MySQL', level: 80 },
-    { name: 'PostgreSQL', level: 70 },
+    { name: 'SQLite', level: 65 },
     { name: 'SQL', level: 80 },
-    { name: 'Power BI', level: 70 },
   ]},
-  { category: 'Outils', icon: '🛠️', items: [
+  { category: 'Outils & pratiques', icon: '🛠️', items: [
     { name: 'Git / GitHub', level: 80 },
-    { name: 'Figma', level: 65 },
-    { name: 'Trello', level: 75 },
+    { name: 'Docker', level: 65 },
+    { name: 'PWA / Service Worker', level: 75 },
+    { name: 'CI/CD', level: 60 },
     { name: 'Agile / Scrum', level: 75 },
+    { name: 'Figma', level: 65 },
   ]},
 ];
 

@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import './Navbar.css';
 
 const links = [
-  { href: '#about',      label: 'À propos' },
+  { href: '#hero',       label: 'À propos' },
   { href: '#skills',     label: 'Compétences' },
   { href: '#projects',   label: 'Projets' },
   { href: '#experience', label: 'Expériences' },

@@ -3,10 +3,9 @@ import './Hero.css';
 
 const ROLES = [
   'Développeur Full Stack',
-  'Développeur React',
+  'Développeur React / TypeScript',
   'Développeur Node.js',
-  'Développeur PHP Symfony',
-  'Étudiant en Master',
+  'Étudiant en Master à Sup de Vinci',
 ];
 
 export default function Hero() {
@@ -47,7 +46,7 @@ export default function Hero() {
         <div className="hero-text">
           <p className="hero-greeting">
             <span className="dot" />
-            Disponible pour stage & alternance
+            Recherche de stage · Disponible immédiatement
           </p>
 
           <h1 className="hero-name">
@@ -61,9 +60,10 @@ export default function Hero() {
           </h2>
 
           <p className="hero-desc">
-            Développeur Full Stack passionné, étudiant en Master à Sup de Vinci.
-            Je construis des applications web modernes avec <strong>React</strong> , <strong>Node.js</strong> et <strong>PHP</strong>.
-            Basé à Nantes, disponible pour une alternance à partir de septembre 2026.
+            Étudiant en Master Développement Full Stack à Sup de Vinci, avec trois expériences en entreprise.
+            J'ai conçu et livré des applications web internes, dont une solution mise en production avec
+            <strong> Node.js</strong>, <strong>Express</strong> et <strong>PostgreSQL</strong>.
+            Basé à Nantes, mobile partout en France, je recherche un stage en développement Full Stack.
           </p>
 
           <div className="hero-actions">
@@ -90,11 +90,13 @@ export default function Hero() {
             </div>
             <pre className="code-body">{`const dreyves = {
   role: "Full Stack Dev",
-  stack: ["React", "Node.js",
-          "Symfony", "MySQL"],
+  stack: ["React", "TypeScript",
+          "Node.js", "Spring Boot",
+          "PostgreSQL", "Docker"],
   location: "Nantes 🇫🇷",
-  available: true,
-  seeking: "Alternance 2026",
+  mobility: "France",
+  available: "immédiatement",
+  seeking: "Stage Full Stack",
   
   code: () => {
     return "Passion + Rigueur";
@@ -108,18 +110,18 @@ export default function Hero() {
               <span className="stat-label">Stages</span>
             </div>
             <div className="stat">
-              <span className="stat-num">6+</span>
+              <span className="stat-num">15+</span>
               <span className="stat-label">Technologies</span>
             </div>
             <div className="stat">
-              <span className="stat-num">4+</span>
-              <span className="stat-label">Projets GitHub</span>
+              <span className="stat-num">7</span>
+              <span className="stat-label">Projets</span>
             </div>
           </div>
         </div>
       </div>
 
-      <a href="#about" className="scroll-indicator">
+      <a href="#skills" className="scroll-indicator">
         <div className="scroll-dot" />
       </a>
     </section>

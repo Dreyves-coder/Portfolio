@@ -19,20 +19,21 @@ export default function Contact() {
       <div className="container">
         <p className="section-tag">// contact</p>
         <h2 className="section-title">On se <span>connecte ?</span></h2>
-        <p className="section-sub">Disponible pour une alternance à partir de septembre 2026</p>
+        <p className="section-sub">Recherche de stage · Disponible immédiatement · Mobilité France</p>
 
         <div className="contact-layout">
           <div className="contact-info">
             <div className="card info-card">
               <h3>Parlons de ton projet 💬</h3>
-              <p>Tu cherches un développeur Full Stack motivé pour une alternance ou un stage ? N'hésite pas à me contacter !</p>
+              <p>Tu cherches un développeur Full Stack motivé pour un stage ? Disponible immédiatement, durée à convenir, mobile partout en France (permis B + véhicule). N'hésite pas à me contacter !</p>
             </div>
             <div className="contact-links">
               {[
                 { icon: '📧', label: 'Email', value: 'mambouenidreyves@gmail.com', href: 'mailto:mambouenidreyves@gmail.com' },
                 { icon: '💼', label: 'LinkedIn', value: 'dreyves-doukanda', href: 'https://linkedin.com/in/dreyves-doukanda' },
                 { icon: '🐙', label: 'GitHub', value: 'Dreyves-coder', href: 'https://github.com/Dreyves-coder' },
-                { icon: '📍', label: 'Localisation', value: 'Nantes, France', href: null },
+                { icon: '📍', label: 'Localisation', value: 'Nantes · Mobilité France', href: null },
+                { icon: '🚗', label: 'Mobilité', value: 'Permis B + véhicule', href: null },
               ].map(item => (
                 <div key={item.label} className="card contact-item">
                   <span className="contact-icon">{item.icon}</span>
