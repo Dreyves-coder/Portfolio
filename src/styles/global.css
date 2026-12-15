@@ -13,6 +13,7 @@
   --accent-2:  #A78BFA;
   --accent-bg: rgba(139, 92, 246, 0.1);
   --nav-bg:    rgba(12, 14, 19, 0.92);
+  --brand-mysql: #6FA8D6;
   --radius:    10px;
   color-scheme: dark;
 }
@@ -30,6 +31,7 @@
   --accent-2:  #6D28D9;
   --accent-bg: rgba(124, 58, 237, 0.09);
   --nav-bg:    rgba(255, 255, 255, 0.92);
+  --brand-mysql: #00758F;
   color-scheme: light;
 }
 

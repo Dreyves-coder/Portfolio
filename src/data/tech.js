@@ -33,7 +33,7 @@ export const TECH = {
   'Symfony':            { icon: SiSymfony,           color: TEXT },
   'Spring Boot':        { icon: SiSpringboot,        color: '#6DB33F' },
   'PostgreSQL':         { icon: SiPostgresql,        color: '#4169E1' },
-  'MySQL':              { icon: SiMysql,             color: '#4479A1' },
+  'MySQL':              { icon: SiMysql,             color: 'var(--brand-mysql)' },
   'SQLite':             { icon: SiSqlite,            color: '#0F80CC' },
   'SQL':                { icon: LuDatabase,          color: '#F29111' },
   'Power BI':           { icon: LuChartColumn,       color: '#F2C811' },
