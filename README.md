@@ -18,6 +18,8 @@ Je recherche un **stage ou une alternance** en développement Full Stack.
 - **Apparition au défilement** – Animations discrètes, désactivées si l'utilisateur préfère réduire les mouvements
 - **Navigation active** – Le lien de la section visible est mis en évidence
 - **Responsive** – Mise en page adaptée au mobile (boutons pleine largeur, chiffres clés en liste)
+- **Icônes en couleur** – Logos des technologies et des marques (LinkedIn, Gmail, GitHub) dans leurs couleurs officielles ; chaque icône de projet, d'information et de catégorie a sa propre couleur, avec une pastille teintée assortie
+- **Couleurs adaptées au thème** – Les logos sombres (GitHub, Express, Symfony, Next.js) suivent la couleur du texte, et le logo MySQL s'éclaircit en thème sombre pour rester lisible
 - **Logos centralisés** – Correspondance technologie → logo + couleur dans `src/data/tech.js`
 
 ## 📂 Projets présentés
@@ -49,6 +51,7 @@ Je recherche un **stage ou une alternance** en développement Full Stack.
 - **Expériences / formations** : `src/components/Experience/Experience.jsx`
 - **Compétences** : `src/components/Skills/Skills.jsx`
 - **Nouvelle technologie** : ajouter son logo et sa couleur dans `src/data/tech.js`
+- **Couleur d'une icône** : champ `color` de l'élément (projets, informations clés, catégories, liens de contact) ; la pastille prend automatiquement une teinte assortie
 
 ## 🚀 Lancer le projet
 
