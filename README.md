@@ -1,15 +1,24 @@
 # 🚀 Portfolio – Dreyves Doukanda Mamboueni
 
 Portfolio personnel développé en React, présentant mon parcours, mes compétences et mes projets.
+Je recherche un **stage ou une alternance** en développement Full Stack.
 
 ## ✨ Sections
 
-- **Hero** – Présentation, informations clés et téléchargement du CV
-- **Compétences** – Stack technique avec logos des technologies
-- **Projets** – Réalisations personnelles et en entreprise
+- **Hero** – Présentation, informations clés, stack principale et téléchargement du CV
+- **Compétences** – Stack technique avec les logos des technologies dans leurs couleurs officielles
+- **Projets** – Projets phares (Mahana Connect, C15 TOUR) avec chiffres clés, puis autres réalisations
 - **Expériences** – Timeline des stages et formations
-- **Contact** – Formulaire de contact
-- **Thème clair / sombre** – Bascule mémorisée dans le navigateur
+- **Contact** – Coordonnées et formulaire de contact
+
+## 🧩 Fonctionnalités
+
+- **Thème clair / sombre** – Bascule dans la navigation, mémorisée dans le navigateur et basée par défaut sur la préférence du système (sans flash au chargement)
+- **Téléchargement du CV** – PDF servi depuis `public/CV_Dreyves_Doukanda.pdf`
+- **Apparition au défilement** – Animations discrètes, désactivées si l'utilisateur préfère réduire les mouvements
+- **Navigation active** – Le lien de la section visible est mis en évidence
+- **Responsive** – Mise en page adaptée au mobile (boutons pleine largeur, chiffres clés en liste)
+- **Logos centralisés** – Correspondance technologie → logo + couleur dans `src/data/tech.js`
 
 ## 📂 Projets présentés
 
@@ -32,6 +41,14 @@ Portfolio personnel développé en React, présentant mon parcours, mes compéte
 - CSS3 (animations, grid, flexbox)
 - react-icons (Lucide, Simple Icons)
 - Google Fonts (Inter)
+
+## ✏️ Mettre à jour le contenu
+
+- **CV** : remplacer `public/CV_Dreyves_Doukanda.pdf` (garder le même nom)
+- **Projets** : tableau `PROJECTS` dans `src/components/Projects/Projects.jsx` (`featured: true` pour un projet phare)
+- **Expériences / formations** : `src/components/Experience/Experience.jsx`
+- **Compétences** : `src/components/Skills/Skills.jsx`
+- **Nouvelle technologie** : ajouter son logo et sa couleur dans `src/data/tech.js`
 
 ## 🚀 Lancer le projet
 
