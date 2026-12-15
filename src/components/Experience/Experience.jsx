@@ -1,4 +1,5 @@
 import { LuBriefcase, LuGraduationCap } from 'react-icons/lu';
+import { TechTag } from '../../data/tech';
 import './Experience.css';
 
 const EXPERIENCES = [
@@ -59,7 +60,7 @@ export default function Experience() {
   return (
     <section id="experience">
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <p className="section-eyebrow">Parcours</p>
           <h2 className="section-title">Expériences et formation</h2>
           <p className="section-sub">Stages en entreprise et cursus universitaire.</p>
@@ -70,7 +71,7 @@ export default function Experience() {
             <h3 className="col-title"><LuBriefcase size={18} /> Expériences professionnelles</h3>
             <div className="timeline">
               {EXPERIENCES.map(e => (
-                <article key={e.company} className="timeline-item">
+                <article key={e.company} className="timeline-item reveal">
                   <span className="timeline-dot" />
                   <div className="exp-header">
                     <div>
@@ -83,7 +84,7 @@ export default function Experience() {
                     {e.tasks.map(t => <li key={t}>{t}</li>)}
                   </ul>
                   <div className="tag-list">
-                    {e.tags.map(t => <span key={t} className="tag">{t}</span>)}
+                    {e.tags.map(t => <TechTag key={t} name={t} />)}
                   </div>
                 </article>
               ))}
@@ -94,7 +95,7 @@ export default function Experience() {
             <h3 className="col-title"><LuGraduationCap size={18} /> Formation</h3>
             <div className="formations">
               {FORMATIONS.map(f => (
-                <div key={f.school} className="card form-card">
+                <div key={f.school} className="card form-card reveal">
                   <p className="form-period">{f.period}</p>
                   <h4>{f.school}</h4>
                   <p className="form-degree">{f.degree}</p>

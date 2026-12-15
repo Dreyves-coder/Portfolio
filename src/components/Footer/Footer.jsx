@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container footer-content">
         <div>
           <p className="footer-name">Dreyves Doukanda Mamboueni</p>
-          <p className="footer-text">Développeur Full Stack · Nantes · Recherche de stage</p>
+          <p className="footer-text">Développeur Full Stack · Nantes · Recherche de stage ou d'alternance</p>
         </div>
         <div className="footer-links">
           <a href="https://github.com/Dreyves-coder" target="_blank" rel="noreferrer" aria-label="GitHub"><LuGithub size={18} /></a>

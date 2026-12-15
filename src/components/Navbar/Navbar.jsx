@@ -21,6 +21,23 @@ export default function Navbar() {
     try { localStorage.setItem('theme', theme); } catch (e) { /* stockage indisponible */ }
   }, [theme]);
 
+  const [active, setActive] = useState('');
+
+  // Met en évidence le lien de la section visible
+  useEffect(() => {
+    const sections = ['#hero', ...links.map(l => l.href)]
+      .map(href => document.querySelector(href))
+      .filter(Boolean);
+    if (!('IntersectionObserver' in window) || sections.length === 0) return undefined;
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) setActive(`#${entry.target.id}`);
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(s => observer.observe(s));
+    return () => observer.disconnect();
+  }, []);
+
   const toggleTheme = () => setTheme(t => (t === 'dark' ? 'light' : 'dark'));
 
   useEffect(() => {
@@ -40,7 +57,14 @@ export default function Navbar() {
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
           {links.map(l => (
             <li key={l.href}>
-              <a href={l.href} onClick={() => setMenuOpen(false)}>{l.label}</a>
+              <a
+                href={l.href}
+                className={active === l.href ? 'active' : ''}
+                aria-current={active === l.href ? 'true' : undefined}
+                onClick={() => setMenuOpen(false)}
+              >
+                {l.label}
+              </a>
             </li>
           ))}
         </ul>

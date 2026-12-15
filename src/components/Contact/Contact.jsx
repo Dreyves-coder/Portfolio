@@ -4,7 +4,7 @@ import './Contact.css';
 
 const LINKS = [
   { icon: LuMail,     label: 'Email',        value: 'mambouenidreyves@gmail.com', href: 'mailto:mambouenidreyves@gmail.com' },
-  { icon: LuLinkedin, label: 'LinkedIn',     value: 'linkedin.com/in/dreyves-doukanda', href: 'https://linkedin.com/in/dreyves-doukanda' },
+  { icon: LuLinkedin, label: 'LinkedIn',     value: 'linkedin.com/in/dreyves-doukanda', href: 'https://linkedin.com/in/dreyves-doukanda', color: '#0A66C2' },
   { icon: LuGithub,   label: 'GitHub',       value: 'github.com/Dreyves-coder', href: 'https://github.com/Dreyves-coder' },
   { icon: LuMapPin,   label: 'Localisation', value: 'Nantes · Mobilité France', href: null },
   { icon: LuCar,      label: 'Mobilité',     value: 'Permis B + véhicule', href: null },
@@ -26,22 +26,22 @@ export default function Contact() {
   return (
     <section id="contact">
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <p className="section-eyebrow">Contact</p>
           <h2 className="section-title">Travaillons ensemble</h2>
-          <p className="section-sub">Recherche de stage · Disponible immédiatement · Mobilité France</p>
+          <p className="section-sub">Stage ou alternance · Disponible immédiatement · Mobilité France</p>
         </div>
 
         <div className="contact-layout">
-          <div className="contact-info">
+          <div className="contact-info reveal">
             <p className="contact-intro">
-              Vous recherchez un développeur Full Stack pour un stage ? Je suis disponible immédiatement,
-              pour une durée à convenir, et mobile partout en France. N'hésitez pas à me contacter.
+              Vous recherchez un développeur Full Stack en stage ou en alternance ? Je suis disponible
+              immédiatement et mobile partout en France. N'hésitez pas à me contacter.
             </p>
             <ul className="contact-links">
-              {LINKS.map(({ icon: Icon, label, value, href }) => (
+              {LINKS.map(({ icon: Icon, label, value, href, color }) => (
                 <li key={label} className="contact-item">
-                  <span className="icon-box"><Icon size={18} /></span>
+                  <span className="icon-box"><Icon size={18} style={color ? { color } : undefined} /></span>
                   <div>
                     <p className="contact-label">{label}</p>
                     {href
@@ -53,7 +53,7 @@ export default function Contact() {
             </ul>
           </div>
 
-          <form className="card contact-form" onSubmit={handleSubmit}>
+          <form className="card contact-form reveal" onSubmit={handleSubmit}>
             <h3>Envoyer un message</h3>
             <div className="form-group">
               <label htmlFor="cf-name">Nom</label>
