@@ -22,6 +22,15 @@ Je recherche un **stage ou une alternance** en développement Full Stack.
 - **Couleurs adaptées au thème** – Les logos sombres (GitHub, Express, Symfony, Next.js) suivent la couleur du texte, et le logo MySQL s'éclaircit en thème sombre pour rester lisible
 - **Logos centralisés** – Correspondance technologie → logo + couleur dans `src/data/tech.js`
 
+## 💼 Compétences présentées
+
+| Catégorie | Technologies |
+| --- | --- |
+| **Frontend** | React, TypeScript, JavaScript, React Native, HTML / CSS, Bootstrap |
+| **Backend & API** | Node.js / Express, API REST / JWT, PHP / Symfony, Java, Spring Boot |
+| **Bases de données & data** | PostgreSQL, MySQL, SQLite, MongoDB, SQL, Power BI |
+| **Outils & pratiques** | Git / GitHub, Docker, PWA / Service Worker, CI/CD, Agile / Scrum, Figma, Trello |
+
 ## 📂 Projets présentés
 
 | Projet | Contexte | Stack |
