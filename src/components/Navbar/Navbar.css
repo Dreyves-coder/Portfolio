@@ -49,10 +49,15 @@
   font-weight: 500;
   padding: 0.45rem 0.8rem;
   border-radius: 6px;
-  transition: color 0.2s;
+  transition: color 0.2s, background-color 0.2s;
 }
-.nav-links a:hover { color: var(--text); }
-.nav-links a.active { color: var(--text); background: var(--surface-2); }
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a.active {
+  color: var(--accent-2);
+  background: var(--accent-bg);
+  outline: none;
+}
 
 .nav-actions { display: flex; align-items: center; gap: 0.5rem; }
 .theme-toggle {
@@ -86,5 +91,5 @@
     display: none;
   }
   .nav-links.open { display: flex; }
-  .nav-links a { display: block; padding: 0.8rem 0; font-size: 1rem; }
+  .nav-links a { display: block; padding: 0.8rem 0.9rem; font-size: 1rem; }
 }
