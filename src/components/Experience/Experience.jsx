@@ -68,7 +68,7 @@ export default function Experience() {
 
         <div className="exp-layout">
           <div>
-            <h3 className="col-title"><LuBriefcase size={18} /> Expériences professionnelles</h3>
+            <h3 className="col-title"><LuBriefcase size={18} style={{ color: '#F59E0B' }} /> Expériences professionnelles</h3>
             <div className="timeline">
               {EXPERIENCES.map(e => (
                 <article key={e.company} className="timeline-item reveal">
@@ -92,7 +92,7 @@ export default function Experience() {
           </div>
 
           <div>
-            <h3 className="col-title"><LuGraduationCap size={18} /> Formation</h3>
+            <h3 className="col-title"><LuGraduationCap size={18} style={{ color: '#3B82F6' }} /> Formation</h3>
             <div className="formations">
               {FORMATIONS.map(f => (
                 <div key={f.school} className="card form-card reveal">

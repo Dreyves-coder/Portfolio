@@ -5,7 +5,7 @@ import './Projects.css';
 const PROJECTS = [
   {
     title: 'Mahana Connect',
-    icon: LuTent,
+    icon: LuTent, color: '#16A34A',
     desc: "Application interne de gestion opérationnelle du Camping Mahana ★★★★ (ménage, maintenance, piscine, animation). Prototype HTML transformé en PWA installable et hors ligne, avec backend Node.js / Express / PostgreSQL, API REST, JWT et gestion des rôles. En production pour 15 utilisateurs et plus de 50 hébergements.",
     tags: ['Node.js', 'Express', 'PostgreSQL', 'PWA', 'Service Worker', 'JWT', 'API REST'],
     github: null,
@@ -23,7 +23,7 @@ const PROJECTS = [
   },
   {
     title: 'C15 TOUR – Gestion de convois',
-    icon: LuTruck,
+    icon: LuTruck, color: '#F97316',
     desc: "Plateforme web de planification et de suivi de convois, menée en équipe sur toute l'année scolaire, de la conception à la livraison à un client réel. Interfaces React/TypeScript, itinéraires et historique des convois, backend Spring Boot et PostgreSQL.",
     tags: ['React', 'TypeScript', 'Spring Boot', 'PostgreSQL', 'Docker', 'API REST'],
     github: null,
@@ -41,7 +41,7 @@ const PROJECTS = [
   },
   {
     title: 'Carbon Trackers – Hackathon',
-    icon: LuLeaf,
+    icon: LuLeaf, color: '#22C55E',
     desc: "Application de suivi d'empreinte carbone développée en équipe lors d'un hackathon. Projet conçu et livré en conditions réelles de compétition, de l'idée au déploiement.",
     tags: ['React', 'Next.js', 'JavaScript', 'Hackathon', 'Équipe'],
     github: null,
@@ -52,7 +52,7 @@ const PROJECTS = [
   },
   {
     title: 'Gestion de tâches – Cabinet d\'avocat',
-    icon: LuScale,
+    icon: LuScale, color: '#CA8A04',
     desc: "Application web de gestion des tâches d'une agence d'avocats, développée en groupe de 4 à Nantes Université. Conception complète : modélisation UML, MCD, base PostgreSQL et backend Symfony.",
     tags: ['PHP', 'Symfony', 'PostgreSQL', 'UML', 'PlantUML', 'Looping MCD'],
     github: null,
@@ -63,7 +63,7 @@ const PROJECTS = [
   },
   {
     title: 'TaskBoard',
-    icon: LuSquareKanban,
+    icon: LuSquareKanban, color: '#3B82F6',
     desc: "Application Kanban full stack avec drag & drop, authentification JWT et gestion complète des tâches. Chaque utilisateur gère ses propres tâches en temps réel.",
     tags: ['React', 'Node.js', 'MySQL', 'JWT', 'Express'],
     github: 'https://github.com/Dreyves-coder/taskboard',
@@ -73,7 +73,7 @@ const PROJECTS = [
   },
   {
     title: 'Plateforme Kinlii',
-    icon: LuHeartPulse,
+    icon: LuHeartPulse, color: '#EF4444',
     desc: "Site WordPress pour une plateforme santé & parentalité, réalisé de l'architecture des pages à la livraison. Intégration avec Elementor et Astra, optimisation SEO et tests fonctionnels.",
     tags: ['WordPress', 'Elementor', 'SEO', 'PHP'],
     github: null,
@@ -84,7 +84,7 @@ const PROJECTS = [
   },
   {
     title: 'App de suivi de projets',
-    icon: LuFolderKanban,
+    icon: LuFolderKanban, color: '#8B5CF6',
     desc: "Application interne développée de A à Z pour l'Agence DEBORD. Gestion des tâches, utilisateurs et échéances avec base de données relationnelle ; outil adopté en interne.",
     tags: ['PHP', 'MySQL', 'JavaScript', 'Bootstrap'],
     github: null,
@@ -95,7 +95,7 @@ const PROJECTS = [
   },
   {
     title: 'Tableaux de bord Power BI',
-    icon: LuChartColumn,
+    icon: LuChartColumn, color: '#EAB308',
     desc: "Dashboards analytiques pour 3 services (RH, Production, Achats) à partir de données Microsoft Dynamics. Indicateurs clés pour la prise de décision.",
     tags: ['Power BI', 'Microsoft Dynamics', 'SQL', 'Data'],
     github: null,
@@ -111,17 +111,17 @@ function ProjectFooter({ p }) {
     <div className="project-links">
       {p.github && (
         <a href={p.github} target="_blank" rel="noreferrer" className="project-link">
-          <LuGithub size={15} /> Code source
+          <LuGithub size={15} className="c-github" /> Code source
         </a>
       )}
       {p.demo && (
         <a href={p.demo} target="_blank" rel="noreferrer" className="project-link">
-          <LuArrowUpRight size={15} /> Démo
+          <LuArrowUpRight size={15} style={{ color: '#22C55E' }} /> Démo
         </a>
       )}
       {!p.github && !p.demo && (
         <span className="project-link disabled">
-          {p.confidential && <LuLock size={14} />}
+          {p.confidential && <LuLock size={14} style={{ color: '#F59E0B' }} />}
           {p.note || 'Projet en entreprise'}
         </span>
       )}
@@ -146,7 +146,7 @@ export default function Projects() {
           {featured.map(({ icon: Icon, ...p }) => (
             <article key={p.title} className="card project-card featured reveal">
               <div className="featured-head">
-                <span className="icon-box icon-box-lg"><Icon size={24} /></span>
+                <span className="icon-box icon-box-lg" style={{ '--icon-color': p.color }}><Icon size={24} /></span>
                 <div>
                   <p className="featured-context">{p.context}</p>
                   <h3 className="project-title">{p.title}</h3>
@@ -175,7 +175,7 @@ export default function Projects() {
           {others.map(({ icon: Icon, ...p }) => (
             <article key={p.title} className="card project-card reveal">
               <div className="project-top">
-                <span className="icon-box"><Icon size={20} /></span>
+                <span className="icon-box" style={{ '--icon-color': p.color }}><Icon size={20} /></span>
                 {p.badge && <span className="project-badge">{p.badge}</span>}
               </div>
               <h3 className="project-title">{p.title}</h3>

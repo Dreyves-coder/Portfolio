@@ -131,9 +131,15 @@ section { padding: 96px 0; border-top: 1px solid var(--border); }
   width: 40px; height: 40px;
   border-radius: 8px;
   background: var(--accent-bg);
-  color: var(--accent-2);
+  background: color-mix(in srgb, var(--icon-color, var(--accent)) 14%, transparent);
+  color: var(--icon-color, var(--accent-2));
   flex-shrink: 0;
 }
+
+/* Couleurs des marques */
+.c-github   { color: var(--text); }
+.c-linkedin { color: #0A66C2; }
+.c-gmail    { color: #EA4335; }
 
 @media (max-width: 768px) {
   .section-title { font-size: 1.6rem; }

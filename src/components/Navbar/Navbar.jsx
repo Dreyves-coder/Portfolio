@@ -76,7 +76,7 @@ export default function Navbar() {
             aria-label={theme === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre'}
             title={theme === 'dark' ? 'Mode clair' : 'Mode sombre'}
           >
-            {theme === 'dark' ? <LuSun size={17} /> : <LuMoon size={17} />}
+            {theme === 'dark' ? <LuSun size={17} style={{ color: '#F59E0B' }} /> : <LuMoon size={17} style={{ color: '#7C3AED' }} />}
           </button>
           <button
             className="burger"

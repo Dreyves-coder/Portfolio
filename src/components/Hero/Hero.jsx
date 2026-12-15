@@ -3,11 +3,11 @@ import { TechIcon } from '../../data/tech';
 import './Hero.css';
 
 const FACTS = [
-  { icon: LuGraduationCap, label: 'Formation', value: 'Master Développement Full Stack – Sup de Vinci' },
-  { icon: LuBriefcase,     label: 'Dernière mission', value: 'Mahana Connect, application mise en production' },
-  { icon: LuMapPin,        label: 'Localisation', value: 'Nantes · Mobilité France' },
-  { icon: LuCalendar,      label: 'Recherche', value: 'Stage ou alternance · Disponible immédiatement' },
-  { icon: LuCar,           label: 'Mobilité', value: 'Permis B + véhicule' },
+  { icon: LuGraduationCap, label: 'Formation', color: '#3B82F6', value: 'Master Développement Full Stack – Sup de Vinci' },
+  { icon: LuBriefcase,     label: 'Dernière mission', color: '#F59E0B', value: 'Mahana Connect, application mise en production' },
+  { icon: LuMapPin,        label: 'Localisation', color: '#EF4444', value: 'Nantes · Mobilité France' },
+  { icon: LuCalendar,      label: 'Recherche', color: '#22C55E', value: 'Stage ou alternance · Disponible immédiatement' },
+  { icon: LuCar,           label: 'Mobilité', color: '#06B6D4', value: 'Permis B + véhicule' },
 ];
 
 const STACK = ['React', 'TypeScript', 'Node.js', 'Express', 'Spring Boot', 'PostgreSQL', 'Docker'];
@@ -61,22 +61,22 @@ export default function Hero() {
 
           <div className="hero-socials">
             <a href="https://github.com/Dreyves-coder" target="_blank" rel="noreferrer" aria-label="GitHub">
-              <LuGithub size={18} /> GitHub
+              <LuGithub size={18} className="c-github" /> GitHub
             </a>
             <a href="https://linkedin.com/in/dreyves-doukanda" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-              <LuLinkedin size={18} color="#0A66C2" /> LinkedIn
+              <LuLinkedin size={18} className="c-linkedin" /> LinkedIn
             </a>
             <a href="mailto:mambouenidreyves@gmail.com" aria-label="Email">
-              <LuMail size={18} /> Email
+              <LuMail size={18} className="c-gmail" /> Email
             </a>
           </div>
         </div>
 
         <aside className="hero-panel card reveal">
           <ul className="facts">
-            {FACTS.map(({ icon: Icon, label, value }) => (
+            {FACTS.map(({ icon: Icon, label, value, color }) => (
               <li key={label}>
-                <span className="icon-box"><Icon size={18} /></span>
+                <span className="icon-box" style={{ '--icon-color': color }}><Icon size={18} /></span>
                 <div>
                   <p className="fact-label">{label}</p>
                   <p className="fact-value">{value}</p>

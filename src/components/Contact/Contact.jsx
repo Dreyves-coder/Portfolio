@@ -3,11 +3,11 @@ import { LuMail, LuLinkedin, LuGithub, LuMapPin, LuCar, LuSend, LuCheck } from '
 import './Contact.css';
 
 const LINKS = [
-  { icon: LuMail,     label: 'Email',        value: 'mambouenidreyves@gmail.com', href: 'mailto:mambouenidreyves@gmail.com' },
+  { icon: LuMail,     label: 'Email',        value: 'mambouenidreyves@gmail.com', href: 'mailto:mambouenidreyves@gmail.com', color: '#EA4335' },
   { icon: LuLinkedin, label: 'LinkedIn',     value: 'linkedin.com/in/dreyves-doukanda', href: 'https://linkedin.com/in/dreyves-doukanda', color: '#0A66C2' },
-  { icon: LuGithub,   label: 'GitHub',       value: 'github.com/Dreyves-coder', href: 'https://github.com/Dreyves-coder' },
-  { icon: LuMapPin,   label: 'Localisation', value: 'Nantes · Mobilité France', href: null },
-  { icon: LuCar,      label: 'Mobilité',     value: 'Permis B + véhicule', href: null },
+  { icon: LuGithub,   label: 'GitHub',       value: 'github.com/Dreyves-coder', href: 'https://github.com/Dreyves-coder', color: 'var(--text)' },
+  { icon: LuMapPin,   label: 'Localisation', value: 'Nantes · Mobilité France', href: null, color: '#EF4444' },
+  { icon: LuCar,      label: 'Mobilité',     value: 'Permis B + véhicule', href: null, color: '#06B6D4' },
 ];
 
 export default function Contact() {
@@ -41,7 +41,7 @@ export default function Contact() {
             <ul className="contact-links">
               {LINKS.map(({ icon: Icon, label, value, href, color }) => (
                 <li key={label} className="contact-item">
-                  <span className="icon-box"><Icon size={18} style={color ? { color } : undefined} /></span>
+                  <span className="icon-box" style={{ '--icon-color': color }}><Icon size={18} /></span>
                   <div>
                     <p className="contact-label">{label}</p>
                     {href
