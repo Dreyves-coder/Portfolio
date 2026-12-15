@@ -131,3 +131,9 @@
   .hero-content { grid-template-columns: 1fr; gap: 2.5rem; }
   .hero-name { font-size: 2.1rem; }
 }
+
+@media (max-width: 560px) {
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; }
+  .hero-status { font-size: 0.78rem; }
+}
