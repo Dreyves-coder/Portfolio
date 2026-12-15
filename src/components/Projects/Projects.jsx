@@ -10,7 +10,7 @@ const PROJECTS = [
     demo: null,
     highlight: true,
     badge: '🚀 En production · 2026',
-    note: 'Projet en entreprise',
+    note: '🔒 Code confidentiel',
   },
   {
     title: 'C15 TOUR – Gestion de convois',
@@ -21,7 +21,7 @@ const PROJECTS = [
     demo: null,
     highlight: true,
     badge: '🎓 Sup de Vinci · 2025 – 2026',
-    note: 'Projet client – Sup de Vinci',
+    note: '🔒 Code confidentiel',
   },
   {
     title: 'Carbon Trackers – Hackathon',
