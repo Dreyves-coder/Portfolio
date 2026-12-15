@@ -19,6 +19,7 @@ const SKILLS = [
     { name: 'MySQL', level: 80 },
     { name: 'SQLite', level: 65 },
     { name: 'SQL', level: 80 },
+    { name: 'Power BI', level: 70 },
   ]},
   { category: 'Outils & pratiques', icon: '🛠️', items: [
     { name: 'Git / GitHub', level: 80 },
@@ -27,6 +28,7 @@ const SKILLS = [
     { name: 'CI/CD', level: 60 },
     { name: 'Agile / Scrum', level: 75 },
     { name: 'Figma', level: 65 },
+    { name: 'Trello', level: 85 },
   ]},
 ];
 

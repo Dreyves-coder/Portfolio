@@ -60,7 +60,7 @@ export default function Hero() {
           </h2>
 
           <p className="hero-desc">
-            Étudiant en Master Développement Full Stack à Sup de Vinci, avec trois expériences en entreprise.
+            Étudiant en Master Développement Full Stack à Sup de Vinci, avec quatre expériences en entreprise.
             J'ai conçu et livré des applications web internes, dont une solution mise en production avec
             <strong> Node.js</strong>, <strong>Express</strong> et <strong>PostgreSQL</strong>.
             Basé à Nantes, mobile partout en France, je recherche un stage en développement Full Stack.
@@ -106,7 +106,7 @@ export default function Hero() {
 
           <div className="hero-stats">
             <div className="stat">
-              <span className="stat-num">3</span>
+              <span className="stat-num">4</span>
               <span className="stat-label">Stages</span>
             </div>
             <div className="stat">
@@ -114,7 +114,7 @@ export default function Hero() {
               <span className="stat-label">Technologies</span>
             </div>
             <div className="stat">
-              <span className="stat-num">7</span>
+              <span className="stat-num">8</span>
               <span className="stat-label">Projets</span>
             </div>
           </div>

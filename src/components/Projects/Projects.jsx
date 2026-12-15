@@ -77,6 +77,17 @@ const PROJECTS = [
     badge: null,
     note: 'Projet en entreprise',
   },
+  {
+    title: 'Tableaux de bord Power BI',
+    emoji: '📈',
+    desc: "Dashboards analytiques pour 3 services (RH, Production, Achats) à partir de données Microsoft Dynamics. Indicateurs clés pour la prise de décision.",
+    tags: ['Power BI', 'Microsoft Dynamics', 'SQL', 'Data'],
+    github: null,
+    demo: null,
+    highlight: false,
+    badge: null,
+    note: 'Projet en entreprise',
+  },
 ];
 
 export default function Projects() {

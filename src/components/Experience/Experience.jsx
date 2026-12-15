@@ -38,6 +38,18 @@ const EXPERIENCES = [
     ],
     tags: ['PHP', 'MySQL', 'JavaScript', 'Bootstrap'],
   },
+  {
+    company: 'Atelier Perrault',
+    role: 'Assistant Data Analyst – Stage',
+    period: 'Juillet 2023 – Sept 2023',
+    emoji: '📊',
+    tasks: [
+      "Tableaux de bord Power BI pour 3 services (RH, Production, Achats)",
+      "Connexion et traitement de données depuis Microsoft Dynamics",
+      "Mise en place d'indicateurs de performance pour la direction",
+    ],
+    tags: ['Power BI', 'Microsoft Dynamics', 'SQL', 'Data'],
+  },
 ];
 
 const FORMATIONS = [
