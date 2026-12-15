@@ -1,17 +1,22 @@
+import { LuGithub, LuLinkedin, LuMail } from 'react-icons/lu';
 import './Footer.css';
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-content">
-        <p className="footer-logo"><span>&lt;</span>Dreyves<span>/&gt;</span></p>
-        <p className="footer-text">Développeur Full Stack · Nantes · Recherche de stage</p>
-        <div className="footer-links">
-          <a href="https://github.com/Dreyves-coder" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/dreyves-doukanda" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="mailto:mambouenidreyves@gmail.com">Email</a>
+        <div>
+          <p className="footer-name">Dreyves Doukanda Mamboueni</p>
+          <p className="footer-text">Développeur Full Stack · Nantes · Recherche de stage</p>
         </div>
-        <p className="footer-copy">© 2026 Dreyves Doukanda Mamboueni · Fait avec React ❤️</p>
+        <div className="footer-links">
+          <a href="https://github.com/Dreyves-coder" target="_blank" rel="noreferrer" aria-label="GitHub"><LuGithub size={18} /></a>
+          <a href="https://linkedin.com/in/dreyves-doukanda" target="_blank" rel="noreferrer" aria-label="LinkedIn"><LuLinkedin size={18} /></a>
+          <a href="mailto:mambouenidreyves@gmail.com" aria-label="Email"><LuMail size={18} /></a>
+        </div>
+      </div>
+      <div className="container">
+        <p className="footer-copy">© 2026 Dreyves Doukanda Mamboueni</p>
       </div>
     </footer>
   );

@@ -1,11 +1,11 @@
 import { useState, useEffect } from 'react';
+import { LuMenu, LuX } from 'react-icons/lu';
 import './Navbar.css';
 
 const links = [
-  { href: '#hero',       label: 'À propos' },
   { href: '#skills',     label: 'Compétences' },
   { href: '#projects',   label: 'Projets' },
-  { href: '#experience', label: 'Expériences' },
+  { href: '#experience', label: 'Parcours' },
   { href: '#contact',    label: 'Contact' },
 ];
 
@@ -14,7 +14,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50);
+    const onScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener('scroll', onScroll);
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -23,7 +23,8 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <a href="#hero" className="nav-logo">
-          <span>&lt;</span>Dreyves<span>/&gt;</span>
+          <span className="nav-mark">DD</span>
+          Dreyves Doukanda
         </a>
 
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
@@ -32,17 +33,14 @@ export default function Navbar() {
               <a href={l.href} onClick={() => setMenuOpen(false)}>{l.label}</a>
             </li>
           ))}
-          <li>
-            <a href="#contact" className="nav-cta" onClick={() => setMenuOpen(false)}>
-              Me contacter
-            </a>
-          </li>
         </ul>
 
-        <button className="burger" onClick={() => setMenuOpen(!menuOpen)}>
-          <span className={menuOpen ? 'open' : ''} />
-          <span className={menuOpen ? 'open' : ''} />
-          <span className={menuOpen ? 'open' : ''} />
+        <button
+          className="burger"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
+        >
+          {menuOpen ? <LuX size={22} /> : <LuMenu size={22} />}
         </button>
       </div>
     </nav>

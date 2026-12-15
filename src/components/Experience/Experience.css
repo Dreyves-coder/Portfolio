@@ -1,38 +1,44 @@
-.exp-layout { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; }
-.col-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 1.5rem; color: #A78BFA; }
-
-.timeline { position: relative; padding-left: 1.5rem; }
-.timeline::before {
-  content: '';
-  position: absolute; left: 0; top: 0; bottom: 0;
-  width: 2px;
-  background: linear-gradient(to bottom, #7C3AED, transparent);
+.exp-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3.5rem; }
+.col-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  margin-bottom: 1.6rem;
 }
-.timeline-item { position: relative; margin-bottom: 1.5rem; }
+.col-title svg { color: var(--accent-2); }
+
+.timeline { position: relative; padding-left: 1.6rem; border-left: 1px solid var(--border-2); }
+.timeline-item { position: relative; padding-bottom: 2.2rem; }
+.timeline-item:last-child { padding-bottom: 0; }
 .timeline-dot {
   position: absolute;
-  left: -1.5rem; top: 1.2rem;
-  width: 10px; height: 10px;
-  background: #7C3AED;
+  left: calc(-1.6rem - 5px); top: 0.4rem;
+  width: 9px; height: 9px;
+  background: var(--bg);
+  border: 2px solid var(--accent);
   border-radius: 50%;
-  border: 2px solid #0F0F1A;
-  box-shadow: 0 0 8px rgba(124,58,237,0.6);
 }
-.timeline-card { padding: 1.3rem; }
-.exp-header { display: flex; align-items: flex-start; gap: 0.8rem; margin-bottom: 1rem; }
-.exp-emoji { font-size: 1.5rem; flex-shrink: 0; }
-.exp-header h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.2rem; }
-.exp-role { color: #A78BFA; font-size: 0.85rem; font-weight: 500; }
-.exp-period { margin-left: auto; color: #64748b; font-size: 0.8rem; white-space: nowrap; font-family: 'Fira Code', monospace; }
+.exp-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }
+.exp-header h4 { font-size: 1rem; font-weight: 600; margin-bottom: 0.15rem; }
+.exp-role { color: var(--accent-2); font-size: 0.88rem; font-weight: 500; }
+.exp-period { color: var(--subtle); font-size: 0.8rem; white-space: nowrap; padding-top: 0.15rem; }
 
-.exp-tasks { padding-left: 1rem; margin-bottom: 1rem; }
-.exp-tasks li { color: #94A3B8; font-size: 0.85rem; line-height: 1.7; margin-bottom: 0.3rem; }
+.exp-tasks { padding-left: 1.1rem; margin-bottom: 0.9rem; }
+.exp-tasks li { color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin-bottom: 0.25rem; }
+.exp-tasks li::marker { color: var(--subtle); }
 
-.formations { display: flex; flex-direction: column; gap: 1rem; }
-.form-card { padding: 1.2rem; display: flex; gap: 0.8rem; align-items: flex-start; }
-.form-emoji { font-size: 1.5rem; flex-shrink: 0; }
-.form-card h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.2rem; }
-.form-degree { color: #94A3B8; font-size: 0.82rem; margin-bottom: 0.2rem; }
-.form-period { color: #A78BFA; font-size: 0.8rem; font-family: 'Fira Code', monospace; }
+.formations { display: flex; flex-direction: column; gap: 0.9rem; }
+.form-card { padding: 1.2rem 1.3rem; }
+.form-period { color: var(--subtle); font-size: 0.78rem; font-weight: 500; margin-bottom: 0.35rem; }
+.form-card h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.2rem; }
+.form-degree { color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
 
-@media (max-width: 768px) { .exp-layout { grid-template-columns: 1fr; } }
+@media (max-width: 900px) {
+  .exp-layout { grid-template-columns: 1fr; gap: 3rem; }
+  .exp-header { flex-direction: column; gap: 0.3rem; }
+}

@@ -1,129 +1,80 @@
-import { useEffect, useState } from 'react';
+import { LuArrowRight, LuGithub, LuLinkedin, LuMail, LuMapPin, LuCalendar, LuCar, LuGraduationCap, LuBriefcase } from 'react-icons/lu';
 import './Hero.css';
 
-const ROLES = [
-  'Développeur Full Stack',
-  'Développeur React / TypeScript',
-  'Développeur Node.js',
-  'Étudiant en Master à Sup de Vinci',
+const FACTS = [
+  { icon: LuGraduationCap, label: 'Formation', value: 'Master Développement Full Stack – Sup de Vinci' },
+  { icon: LuBriefcase,     label: 'Dernière mission', value: 'Mahana Connect, application mise en production' },
+  { icon: LuMapPin,        label: 'Localisation', value: 'Nantes · Mobilité France' },
+  { icon: LuCalendar,      label: 'Disponibilité', value: 'Immédiate, durée à convenir' },
+  { icon: LuCar,           label: 'Mobilité', value: 'Permis B + véhicule' },
+];
+
+const STATS = [
+  { num: '4',   label: 'Stages en entreprise' },
+  { num: '8',   label: 'Projets réalisés' },
+  { num: '15+', label: 'Technologies' },
 ];
 
 export default function Hero() {
-  const [roleIndex, setRoleIndex] = useState(0);
-  const [displayed, setDisplayed] = useState('');
-  const [typing, setTyping] = useState(true);
-
-  useEffect(() => {
-    const current = ROLES[roleIndex];
-    if (typing) {
-      if (displayed.length < current.length) {
-        const t = setTimeout(() => setDisplayed(current.slice(0, displayed.length + 1)), 80);
-        return () => clearTimeout(t);
-      } else {
-        const t = setTimeout(() => setTyping(false), 1800);
-        return () => clearTimeout(t);
-      }
-    } else {
-      if (displayed.length > 0) {
-        const t = setTimeout(() => setDisplayed(displayed.slice(0, -1)), 40);
-        return () => clearTimeout(t);
-      } else {
-        setRoleIndex((roleIndex + 1) % ROLES.length);
-        setTyping(true);
-      }
-    }
-  }, [displayed, typing, roleIndex]);
-
   return (
     <section id="hero" className="hero">
-      <div className="hero-bg">
-        <div className="blob blob1" />
-        <div className="blob blob2" />
-        <div className="grid-overlay" />
-      </div>
-
       <div className="container hero-content">
         <div className="hero-text">
-          <p className="hero-greeting">
-            <span className="dot" />
+          <p className="hero-status">
+            <span className="status-dot" />
             Recherche de stage · Disponible immédiatement
           </p>
 
-          <h1 className="hero-name">
-            Salut, je suis<br />
-            <span>Dreyves Doukanda</span>
-          </h1>
-
-          <h2 className="hero-role">
-            <span className="typed">{displayed}</span>
-            <span className="cursor">|</span>
-          </h2>
+          <h1 className="hero-name">Dreyves Doukanda Mamboueni</h1>
+          <p className="hero-role">Développeur Full Stack</p>
 
           <p className="hero-desc">
             Étudiant en Master Développement Full Stack à Sup de Vinci, avec quatre expériences en entreprise.
             J'ai conçu et livré des applications web internes, dont une solution mise en production avec
-            <strong> Node.js</strong>, <strong>Express</strong> et <strong>PostgreSQL</strong>.
-            Basé à Nantes, mobile partout en France, je recherche un stage en développement Full Stack.
+            Node.js, Express et PostgreSQL. Basé à Nantes et mobile partout en France, je recherche un stage
+            en développement Full Stack.
           </p>
 
           <div className="hero-actions">
-            <a href="#projects" className="btn btn-primary">Voir mes projets ↓</a>
+            <a href="#projects" className="btn btn-primary">Voir mes projets <LuArrowRight size={16} /></a>
             <a href="#contact" className="btn btn-outline">Me contacter</a>
           </div>
 
           <div className="hero-socials">
-            <a href="https://github.com/Dreyves-coder" target="_blank" rel="noreferrer">
-              GitHub
+            <a href="https://github.com/Dreyves-coder" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <LuGithub size={18} /> GitHub
             </a>
-            <a href="https://linkedin.com/in/dreyves-doukanda" target="_blank" rel="noreferrer">
-              LinkedIn
+            <a href="https://linkedin.com/in/dreyves-doukanda" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <LuLinkedin size={18} /> LinkedIn
             </a>
-            <a href="mailto:mambouenidreyves@gmail.com">Email</a>
+            <a href="mailto:mambouenidreyves@gmail.com" aria-label="Email">
+              <LuMail size={18} /> Email
+            </a>
           </div>
         </div>
 
-        <div className="hero-visual">
-          <div className="code-card">
-            <div className="code-header">
-              <span className="dot red" /><span className="dot yellow" /><span className="dot green" />
-              <span className="code-file">dreyves.js</span>
-            </div>
-            <pre className="code-body">{`const dreyves = {
-  role: "Full Stack Dev",
-  stack: ["React", "TypeScript",
-          "Node.js", "Spring Boot",
-          "PostgreSQL", "Docker"],
-  location: "Nantes 🇫🇷",
-  mobility: "France",
-  available: "immédiatement",
-  seeking: "Stage Full Stack",
-  
-  code: () => {
-    return "Passion + Rigueur";
-  }
-}`}</pre>
-          </div>
-
+        <aside className="hero-panel card">
+          <ul className="facts">
+            {FACTS.map(({ icon: Icon, label, value }) => (
+              <li key={label}>
+                <span className="icon-box"><Icon size={18} /></span>
+                <div>
+                  <p className="fact-label">{label}</p>
+                  <p className="fact-value">{value}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
           <div className="hero-stats">
-            <div className="stat">
-              <span className="stat-num">4</span>
-              <span className="stat-label">Stages</span>
-            </div>
-            <div className="stat">
-              <span className="stat-num">15+</span>
-              <span className="stat-label">Technologies</span>
-            </div>
-            <div className="stat">
-              <span className="stat-num">8</span>
-              <span className="stat-label">Projets</span>
-            </div>
+            {STATS.map(s => (
+              <div key={s.label} className="stat">
+                <span className="stat-num">{s.num}</span>
+                <span className="stat-label">{s.label}</span>
+              </div>
+            ))}
           </div>
-        </div>
+        </aside>
       </div>
-
-      <a href="#skills" className="scroll-indicator">
-        <div className="scroll-dot" />
-      </a>
     </section>
   );
 }
