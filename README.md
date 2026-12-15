@@ -4,11 +4,12 @@ Portfolio personnel développé en React, présentant mon parcours, mes compéte
 
 ## ✨ Sections
 
-- **Hero** – Présentation avec effet de frappe animé
-- **Compétences** – Stack technique avec barres de progression
+- **Hero** – Présentation, informations clés et téléchargement du CV
+- **Compétences** – Stack technique avec logos des technologies
 - **Projets** – Réalisations personnelles et en entreprise
 - **Expériences** – Timeline des stages et formations
 - **Contact** – Formulaire de contact
+- **Thème clair / sombre** – Bascule mémorisée dans le navigateur
 
 ## 📂 Projets présentés
 
@@ -29,7 +30,8 @@ Portfolio personnel développé en React, présentant mon parcours, mes compéte
 
 - React 18
 - CSS3 (animations, grid, flexbox)
-- Google Fonts (Inter + Fira Code)
+- react-icons (Lucide, Simple Icons)
+- Google Fonts (Inter)
 
 ## 🚀 Lancer le projet
 

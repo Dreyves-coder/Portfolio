@@ -1,4 +1,4 @@
-import { LuArrowRight, LuGithub, LuLinkedin, LuMail, LuMapPin, LuCalendar, LuCar, LuGraduationCap, LuBriefcase } from 'react-icons/lu';
+import { LuArrowRight, LuDownload, LuGithub, LuLinkedin, LuMail, LuMapPin, LuCalendar, LuCar, LuGraduationCap, LuBriefcase } from 'react-icons/lu';
 import './Hero.css';
 
 const FACTS = [
@@ -37,6 +37,9 @@ export default function Hero() {
 
           <div className="hero-actions">
             <a href="#projects" className="btn btn-primary">Voir mes projets <LuArrowRight size={16} /></a>
+            <a href="/CV_Dreyves_Doukanda.pdf" download="CV_Dreyves_Doukanda.pdf" className="btn btn-outline">
+              <LuDownload size={16} /> Télécharger mon CV
+            </a>
             <a href="#contact" className="btn btn-outline">Me contacter</a>
           </div>
 
