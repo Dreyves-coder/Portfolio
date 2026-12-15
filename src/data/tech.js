@@ -2,8 +2,9 @@ import {
   SiReact, SiTypescript, SiJavascript, SiHtml5, SiBootstrap, SiNextdotjs,
   SiNodedotjs, SiExpress, SiJsonwebtokens, SiPhp, SiSymfony, SiSpringboot,
   SiPostgresql, SiMysql, SiSqlite, SiGit, SiDocker, SiPwa, SiGithubactions,
-  SiFigma, SiTrello, SiWordpress, SiElementor, SiOpenapiinitiative, SiUml,
+  SiFigma, SiTrello, SiWordpress, SiElementor, SiOpenapiinitiative, SiUml, SiMongodb,
 } from 'react-icons/si';
+import { FaJava } from 'react-icons/fa';
 import {
   LuDatabase, LuChartColumn, LuChartLine, LuRefreshCw, LuWifiOff, LuSearch,
   LuUsers, LuTrophy, LuNetwork, LuLayers,
@@ -31,10 +32,12 @@ export const TECH = {
   'PHP':                { icon: SiPhp,               color: '#777BB4' },
   'PHP / Symfony':      { icon: SiSymfony,           color: TEXT },
   'Symfony':            { icon: SiSymfony,           color: TEXT },
+  'Java':               { icon: FaJava,              color: '#ED8B00' },
   'Spring Boot':        { icon: SiSpringboot,        color: '#6DB33F' },
   'PostgreSQL':         { icon: SiPostgresql,        color: '#4169E1' },
   'MySQL':              { icon: SiMysql,             color: 'var(--brand-mysql)' },
   'SQLite':             { icon: SiSqlite,            color: '#0F80CC' },
+  'MongoDB':            { icon: SiMongodb,           color: '#47A248' },
   'SQL':                { icon: LuDatabase,          color: '#F29111' },
   'Power BI':           { icon: LuChartColumn,       color: '#F2C811' },
   'Microsoft Dynamics': { icon: LuLayers,            color: '#3B82F6' },

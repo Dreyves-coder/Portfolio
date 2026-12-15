@@ -7,10 +7,10 @@ const SKILLS = [
     'React', 'TypeScript', 'JavaScript', 'React Native', 'HTML / CSS', 'Bootstrap',
   ]},
   { category: 'Backend & API', icon: LuServer, color: '#22C55E', items: [
-    'Node.js / Express', 'API REST / JWT', 'PHP / Symfony', 'Spring Boot',
+    'Node.js / Express', 'API REST / JWT', 'PHP / Symfony', 'Java', 'Spring Boot',
   ]},
   { category: 'Bases de données & data', icon: LuDatabase, color: '#F59E0B', items: [
-    'PostgreSQL', 'MySQL', 'SQLite', 'SQL', 'Power BI',
+    'PostgreSQL', 'MySQL', 'SQLite', 'MongoDB', 'SQL', 'Power BI',
   ]},
   { category: 'Outils & pratiques', icon: LuWrench, color: '#EC4899', items: [
     'Git / GitHub', 'Docker', 'PWA / Service Worker', 'CI/CD', 'Agile / Scrum', 'Figma', 'Trello',
